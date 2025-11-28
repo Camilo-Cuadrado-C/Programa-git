@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papelería Arte en papel</title>
+  
+  <link rel="stylesheet" href="css.css">
+  <link rel="stylesheet" href="bienvenida.css">
+  <link rel="stylesheet" href="estilosPagina.css">
+  <link rel="stylesheet" href="carrusel.css">
+  <link rel="stylesheet" href="carrito.css">
+  <link rel="stylesheet" href="alerta.css">
+  
+  <!-- Iconos de Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="logo">
+      <img src="img/imagen arte en papel.png" alt="Logo Papelería">
+      </div>
+      
+    <div class="search">
+      <input type="text" placeholder="¿Qué estás buscando?">
+      <button>🔍</button>
+    </div>
+
+    <nav>
+      <ul>
+        <li>
+          <li>
+  <!--  Carrito de compras -->
+  <div class="btn-cart">
+    <button type="button"><i class="fa-solid fa-cart-shopping icon-cart"></i></button>  
+    <span id="cartCount">0</span>
+
+    <div class="cart">
+      <div class="cart-responsive">
+        <table>
+          <thead>
+            <tr>
+              <th>Imagen</th>
+              <th>Descripción</th>
+              <th>Precio</th>
+              <th>Cantidad</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="contentProducts">
+            <!-- Aquí se agregan los productos dinámicamente -->
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="5" class="total">
+                <h4>Total: <span id="total">$0</span></h4>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="5">
+                <button type="button" id="vaciarCarrito">Vaciar carro</button>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </div>
+  <!-- 🔼 Fin del carrito -->
+
+        </li>
+        </li>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+</header>
+
+
+
+  <!-- Contenedor principal -->
+  <main class="contenido">
+    <!-- Menú lateral -->
+    <aside class="categorias">
+      <h2>Categorías</h2>
+      <ul>
+        <li>Útiles Escolares</li>
+        <li>Cuadernos</li>
+        <li>Arte y Manualidades</li>
+        <li>Papelería</li>
+        <li>Oficina</li>
+        <li>Libros</li>
+      </ul>
+    </aside>
+
+    <!-- Productos -->
+    <section id="productos" class="productos">
+
+      <div class="titulo-bienvenida">
+      <h1>Bienvenidos a Papelería Arte en papel</h1>
+      <p>Tu tienda de confianza para todo lo relacionado con papelería.</p>
+    </div>
+
+      <h2>Productos populares</h2>
+      <div class="lista-productos">
+        <div class="producto">
+          <img src="img/cuaderno argollados.jpeg" alt="Cuaderno">
+          <h3>Cuaderno Argollado</h3>
+          <p class="precio">$9.000</p>
+           <button class="btn-agregar" data-id="1"="">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/set de lapices.png" alt="Lápices">
+          <h3>Set de Lápices Mongol x12 unds</h3>
+          <p class="precio">$14.500</p>
+           <button class="btn-agregar" data-id="2">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/marcadores.jpg" alt="Marcadores">
+          <h3>Marcadores de Colores</h3>
+          <p class="precio">$16.000</p>
+           <button class="btn-agregar" data-id="3">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/resma.jpg" alt="Resma de papel">
+          <h3>Resma de Papel A4</h3>
+          <p class="precio">$16.100</p>
+              <button class="btn-agregar" data-id="4">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/lapicero bic.jpg" alt="lapicero bic">
+          <h3>Lapiceros Bic</h3>
+          <p class="precio">$1.400</p>
+              <button class="btn-agregar" data-id="5">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/calculadora.jpg" alt="calculadora">
+          <h3>Calculadora Electrónica Office Esco OE-971</h3>
+          <p class="precio">$29.000</p>
+              <button class="btn-agregar" data-id="6">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/sobre_manila.jpg" alt="sobre_manila">
+          <h3>Sobre de manila</h3>
+          <p class="precio">$800</p>
+              <button class="btn-agregar" data-id="7">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+          <img src="img/plastilina.jpg" alt="plastilina">
+          <h3>Plastilina Jumbo Kores</h3>
+          <p class="precio">$8.460</p>
+              <button class="btn-agregar" data-id="8">Agregar al carrito</button>
+        </div>
+
+
+        <div class="producto">
+          <img src="img/libro.jpeg" alt="libro">
+          <h3>Cien años de soledad</h3>
+          <p class="precio">$43.650</p>
+              <button class="btn-agregar" data-id="9">Agregar al carrito</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+    <!--Carrusel de marcas-->
+  <section class="marcas">
+    <h2>Distribuimos las marcas de papelería líderes en Colombia</h2>
+    <div class="carrusel">
+      <div class="carrusel-track">
+        <img src="img/logo de reprograf.webp" alt="reprograf">
+        <img src="img/logo de paper.png" alt="PaperMate">
+        <img src="img/logo de pappyer.avif" alt="pappyer">
+        <img src="img/logo de bic.png" alt="bic">
+        <img src="img/logo de sharpie.png" alt="Sharpie">
+        <img src="img/norma logo.png" alt="norma">
+        <img src="img/casio logo.png" alt="Casio">
+        <!-- duplicadas para efecto continuo -->
+        <img src="img/logo de reprograf.webp" alt="reprograf">
+        <img src="img/logo de paper.png" alt="PaperMate">
+        <img src="img/logo de pappyer.avif" alt="pappyer">
+        <img src="img/logo de bic.png" alt="bic">
+        <img src="img/logo de sharpie.png" alt="Sharpie">
+        <img src="img/norma logo.png" alt="norma">
+        <img src="img/casio logo.png" alt="Casio">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Papelería Arte en papel - Todos los derechos reservados</p>
+  </footer>
+
+  
+  <script src="js/appCarrito.js"></script>
+
+</body>
+</html>

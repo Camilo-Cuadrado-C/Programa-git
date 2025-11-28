@@ -1,0 +1,297 @@
+body {
+font-family: 'Poppins', sans-serif;
+margin: 0;
+padding: 0;
+}
+
+/* Botón del carrito */
+.btn-cart {
+position: relative;
+display: inline-block;
+
+}
+
+.btn-cart button {
+background-color: #d62828; /* rojo papelería */
+border: none;
+color: white;
+font-size: 20px;
+padding: 10px 15px;
+border-radius: 50%;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+.btn-cart button:hover {
+background-color: #b71c1c;
+}
+
+/* Contador del carrito */
+#cartCount {
+background-color: #ffb703;
+color: #000;
+font-weight: bold;
+border-radius: 50%;
+padding: 2px 6px;
+font-size: 12px;
+position: absolute;
+top: 0;
+right: 0;
+transform: translate(50%, -40%);
+}
+
+/* Carrito desplegable */
+.cart {
+display: none; /* Oculto por defecto */
+position: absolute;
+right: 0;
+top: 55px;
+width: 400px;
+background-color: #fff;
+border-radius: 10px;
+box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+z-index: 999;
+opacity: 0;
+visibility: hidden;
+transform: translateY(-10px);
+transition: opacity 10s ease, transform 10s ease, visibility 10s;
+}
+
+.btn-cart:hover .cart, 
+.cart:hover {
+display: block; /* Muestra el carrito al pasar el mouse */
+opacity: 1;
+visibility: visible;
+transform: translateY(0);
+}
+
+
+/* Contenido del carrito */
+.cart-responsive {
+max-height: 300px;
+overflow-y: auto;
+}
+
+.cart table {
+width: 100%;
+border-collapse: collapse;
+font-size: 14px;
+}
+
+.cart th {
+background-color: #ef233c;
+color: white;
+padding: 10px;
+text-align: center;
+}
+
+.cart td {
+text-align: center;
+padding: 10px;
+border-bottom: 1px solid #ddd;
+}
+
+.cart img {
+width: 80px;
+height: 80px;
+border-radius: 5px;
+object-fit: cover;
+}
+
+/* Input de cantidad */
+.cart input[type="number"] {
+width: 50px;
+padding: 5px;
+border: 1px solid #ddd;
+border-radius: 5px;
+}
+
+/* Botón eliminar */
+.cart button {
+background-color: #ef233c;
+color: white;
+border: none;
+border-radius: 20px;
+padding: 5px 10px;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+.cart button:hover {
+background-color: #d62828;
+}
+
+/* Total */
+.total {
+background-color: #f8f9fa;
+font-weight: bold;
+text-align: right;
+padding: 10px;
+}
+
+/* Botón vaciar carrito */
+#emptyCart {
+background-color: #003049;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+transition: background 0.3s;
+width: 100%;
+}
+
+#emptyCart:hover {
+background-color: #001f33;
+}
+
+/* Scroll del carrito */
+.cart-responsive::-webkit-scrollbar {
+width: 6px;
+}
+
+.cart-responsive::-webkit-scrollbar-thumb {
+background-color: #b0b4af;
+border-radius: 10px;
+}
+
+/* Sombra y animación suave */
+.cart {
+animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+from { opacity: 0; transform: translateY(-10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Estilos para el ícono del carrito --- */
+.carrito-icono {
+  position: relative;
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  margin-right: 10px;
+}
+
+.carrito-icono:hover {
+  color: #ffcc00;
+  transform: scale(1.2);
+}
+
+/* --- Contador del carrito --- */
+.carrito-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: #ffcc00;
+  color: black;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Ajuste del enlace del carrito --- */
+.carrito-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+.carrito-toggle:hover {
+  color: #ffcc00;
+}
+
+/* texto oscuro en el carrito*/
+.cart, #carrito, .carrito-dropdown {
+  color: #111; 
+}
+
+/* tablas del carrito */
+.cart table,
+.tabla-carrito,
+.carrito-contenido table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #111;
+  background: transparent;
+  table-layout: fixed; /* evita que una columna colapse */
+}
+
+/* cabeceras */
+.cart th,
+.tabla-carrito th,
+.carrito-contenido th {
+  background: #d62828; /* color de cabecera */
+  color: #fff;
+  padding: 8px;
+  text-align: right;
+  font-weight: 700;
+}
+
+/* celdas: texto visible y ajuste de palabra */
+.cart td,
+.tabla-carrito td,
+.carrito-contenido td {
+  color: #111;
+  padding: 8px;
+  vertical-align: middle;
+  font-size: 14px;
+  word-wrap: break-word;
+  white-space: normal; 
+}
+
+/* columna descripción (segundo td) alineada a la izquierda y con ancho máximo */
+.tabla-carrito td:nth-child(2),
+.cart td:nth-child(2),
+.carrito-contenido td:nth-child(2) {
+  text-align: left;
+  max-width: 180px;
+}
+
+/* columna precio/subtotal destacada */
+.tabla-carrito td:nth-child(3),
+.cart td.price,
+.carrito-contenido td.price {
+  font-weight: 700;
+  color: #111;
+}
+
+/* imagen más clara y visible */
+.cart img,
+.tabla-carrito img,
+.carrito-contenido img {
+  display: block;
+  width: px;
+  height: auto;
+}
+
+/* asegurar que el contenedor tenga fondo distinto al texto */
+.cart,
+#carrito,
+.carrito-dropdown {
+  background: #fff;
+}
+
+/* inputs y botones dentro del carrito */
+.cart input[type="number"],
+.tabla-carrito input[type="number"],
+.carrito-contenido input[type="number"] {
+  width: 56px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* mensaje vacío */
+.carrito-vacio {
+  color: #666;
+  padding: 12px;
+  text-align: center;
+}

@@ -1,0 +1,45 @@
+.marcas {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #ffffff;
+}
+
+.marcas h2 {
+  color: #000000;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+/* Contenedor visible */
+.carrusel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Pista animada */
+.carrusel-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 25s linear infinite;
+}
+
+.carrusel-track img {
+  height: 60px;
+  width: auto;
+  transition: transform 0.3s;
+}
+
+.carrusel-track img:hover {
+  transform: scale(1.1);
+}
+
+/* Animación del desplazamiento infinito */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
